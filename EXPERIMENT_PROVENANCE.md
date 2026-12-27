@@ -15,7 +15,7 @@ Manuscript: *Feature Fusion, Robustness, And XAI Auditing for Paperboard Dent Cl
 | MAT-01C | 6101598814839cfe08c6 | matched augmented full fusion (909) | Section 3.5, Table 8 |
 | ROB-01 | 6101598814839cfe08c6 / uji_ketahanan_v2_audit | fixed-model synthetic robustness, uses MAT-01A–C only | Section 3.6, Table 9 |
 
-The group IDs above are documentation labels. The run IDs are original identifiers. `CHECKPOINT_MANIFEST.csv` lists 26 entries (one development bundle and 25 fold-specific checkpoints); it does not imply that DEV-01 contains a single SVM. The manifest records SHA-256 hashes from the original files, not retrained models. Its proposed archive paths are pending publication.
+The group IDs above are documentation labels. The run IDs are original identifiers. `CHECKPOINT_MANIFEST.csv` lists 26 entries (one development bundle and 25 fold-specific checkpoints); it does not imply that DEV-01 contains a single SVM. The manifest records SHA-256 hashes from the original files, not retrained models. The archive members are available in [GitHub Release v1.0.0](https://github.com/naniksusanti26-crypto/packaging-defect-detection/releases/tag/v1.0.0), asset [packaging_defect_checkpoints.zip](https://github.com/naniksusanti26-crypto/packaging-defect-detection/releases/download/v1.0.0/packaging_defect_checkpoints.zip). The release asset SHA-256 (`eb7941ea7eff43ec4478767db13cd5d27faa09b0f850a66ebe296d6ff88cd574`) matches the locally verified archive. All 26 checkpoint hashes match the manifest; the original image files are not included.
 
 ## Reconciliation of OOF errors
 

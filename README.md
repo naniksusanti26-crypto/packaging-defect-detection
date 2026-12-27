@@ -2,7 +2,13 @@
 
 Research code and experimental provenance for the paperboard dent classification study. The study evaluates Sobel-HOG, geometry and deformation features with RBF-SVM and PSO tuning, synthetic robustness and an archived XAI audit.
 
-**Artifact status:** This documentation is prepared for the revised repository. The checkpoint manifest lists original files verified in the author's storage. The proposed checkpoint archive `packaging_defect_checkpoints.zip` has not yet been confirmed as publicly uploaded; no download URL is asserted. Update this status and the manifest with the verified release URL after publication.
+**Artifact status:** The original checkpoint archive is publicly available in [GitHub Release v1.0.0](https://github.com/naniksusanti26-crypto/packaging-defect-detection/releases/tag/v1.0.0) (source snapshot commit `7ed2a88e979ca3567c89e95f532531ba42317201`).
+
+- **Download:** [packaging_defect_checkpoints.zip](https://github.com/naniksusanti26-crypto/packaging-defect-detection/releases/download/v1.0.0/packaging_defect_checkpoints.zip)
+- **Archive size:** 253,458,236 bytes.
+- **Archive SHA-256:** `eb7941ea7eff43ec4478767db13cd5d27faa09b0f850a66ebe296d6ff88cd574`.
+- **Contents:** 26 original checkpoint files (one development bundle and 25 fold-specific checkpoints), 17 supporting files and one archive-member checksum inventory. GitHub's displayed asset SHA-256 matches the locally verified archive; all 26 checkpoint hashes match [CHECKPOINT_MANIFEST.csv](CHECKPOINT_MANIFEST.csv).
+- The archive includes derived feature matrices, dataset metadata, fold assignments and evaluation outputs, but not the original image files.
 
 ## Where to start
 
@@ -15,7 +21,7 @@ Research code and experimental provenance for the paperboard dent classification
 
 ## Data and protocol
 
-500 JPG images (250 dented and 250 normal), five packaging brands. Label 0 is normal and 1 is dented. The original dataset is available from the corresponding author upon reasonable request; the raw images are not part of this documentation package. Set the dataset path in each relevant notebook block or script; preserve original relative names, labels, file order and bytes when reproducing an archived run. The evaluation is exploratory at image level because physical packaging-unit identifiers were not recorded. Views of one unit may cross folds; this is not independent-object/brand validation.
+500 JPG images (250 dented and 250 normal), five packaging brands. Label 0 is normal and 1 is dented. The original image dataset is not publicly released; requests for access may be directed to the corresponding author and are subject to author approval. The raw images are not part of the public repository or release archive. Set the dataset path in each relevant notebook block or script; preserve original relative names, labels, file order and bytes when reproducing an archived run. The evaluation is exploratory at image level because physical packaging-unit identifiers were not recorded. Views of one unit may cross folds; this is not independent-object/brand validation.
 
 Recorded matched protocol: 5 outer stratified folds, 3 inner folds, outer seed 42, four augmentation attempts per training image, 30 PSO candidate evaluations per outer fold. Validation and clean testing use original images. Hyperparameters and scaling are selected within the training partition. See source and manuscript for specifics.
 
@@ -35,15 +41,15 @@ Notebook cells are numbered from 1 in the table below (JSON index plus 1), not C
 
 The public notebook preserves the original cell source and Google Colab/Drive paths, but all execution outputs and display state have been removed to avoid redistributing source-image displays. Original outputs are retained by the authors and the numerical audit evidence is supplied separately in audit/. Correct the dataset/location variables in a working copy before execution. A retraining run may not yield the archived checkpoint identities. To audit the published results rather than train new models, load the stored model/scaler and original feature cache for the corresponding run, preserving the exact paths and data identities.
 
-For XAI, obtain the original ARC-01B checkpoint files, `manifest_dataset.csv`, `konfigurasi_dan_identitas.json` and `fitur_asli.joblib` for run `7730ea45d2bbf782585b`. Obtain the raw images from the author. Run the original Python script via notebook cell 15, or in a separate Colab runtime using recorded archived versions. If the script prompts for a run directory, select the exact archived ID above, not the matched run; alternatively set its `RUN_DIR` in a local working copy and set `DATASET_DIR`. Do not modify the preserved source file or bypass version/identity checks.
+For XAI, obtain the original ARC-01B checkpoint files, `manifest_dataset.csv`, `konfigurasi_dan_identitas.json` and `fitur_asli.joblib` for run `7730ea45d2bbf782585b`. Access to the original images is required for image-based XAI and is subject to author approval. Run the original Python script via notebook cell 15, or in a separate Colab runtime using recorded archived versions. If the script prompts for a run directory, select the exact archived ID above, not the matched run; alternatively set its `RUN_DIR` in a local working copy and set `DATASET_DIR`. Do not modify the preserved source file or bypass version/identity checks.
 
-For robustness, use the 15 MAT-01 fold checkpoints, run `6101598814839cfe08c6`, `ablasi_tiga_representasi_v1/protokol.json`, its original feature cache and original images in the matched environment. Run notebook cell 17 with the exact run ID and correct dataset path. It uses a fixed classifier/scaler and no retraining. Verify the folder exists before launching; do not accept fallback to an unrelated run.
+For robustness, use the 15 MAT-01 fold checkpoints, run `6101598814839cfe08c6`, `ablasi_tiga_representasi_v1/protokol.json`, its original feature cache and, subject to author approval, the original images in the matched environment. Run notebook cell 17 with the exact run ID and correct dataset path. It uses a fixed classifier/scaler and no retraining. Verify the folder exists before launching; do not accept fallback to an unrelated run.
 
 Archived XAI does not explain the matched robustness models. The archive documentation should be consulted before interpreting any score or figure.
 
 ## Model files and verification
 
-Once the proposed release archive is available, extract it preserving archive member paths. Compare each model file's SHA-256 to the manifest before using it. Do not load untrusted joblib/pickle files: only load the author's verified artifacts. Source paths in the original scripts may need to be pointed at the extracted run directories; no scientific preprocessing or model changes are needed for this mapping. The original full dataset identities and feature caches are distinct from raw image access and must be distributed only with appropriate authorization.
+Download the release archive linked above and extract it preserving archive member paths. Compare each model file's SHA-256 to the manifest before using it. Do not load untrusted joblib/pickle files: only load the author's verified artifacts. Source paths in the original scripts may need to be pointed at the extracted run directories; no scientific preprocessing or model changes are needed for this mapping. Dataset identities and feature caches are included in the published archive; access to original images is separate and is subject to author approval.
 
 ## Limitations
 
