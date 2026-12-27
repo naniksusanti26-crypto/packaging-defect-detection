@@ -1,0 +1,6 @@
+Eksperimen,TP,TN,FN,FP,Accuracy (%),Prediksi berubah,Selisih skor maks
+Archived tanpa augmentasi,212,235,38,15,89.4,0,0.0
+Archived dengan augmentasi,225,231,25,19,91.2,0,0.0
+Matched Sobel-HOG 900,225,231,25,19,91.2,0,0.0
+Matched Sobel-HOG Geometry 906,225,232,25,18,91.4,0,0.0
+Matched Full Fusion 909,222,233,28,17,91.0,0,0.0

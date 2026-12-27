@@ -1,0 +1,7 @@
+Kondisi,Representasi,Jumlah citra,FN,FP,Accuracy (%)
+Asli,Fusi_Lengkap_909,500,28,17,91.0
+Asli,Sobel_HOG_900,500,25,19,91.2
+Asli,Sobel_HOG_Geometri_906,500,25,18,91.4
+Blur_sigma_15,Fusi_Lengkap_909,500,48,8,88.8
+Blur_sigma_15,Sobel_HOG_900,500,51,9,88.0
+Blur_sigma_15,Sobel_HOG_Geometri_906,500,51,9,88.0

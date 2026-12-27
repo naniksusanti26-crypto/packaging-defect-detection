@@ -1,0 +1,5 @@
+Kasus XAI artikel,Fold,Index,Kategori archived,Skor archived,Kategori matched,Skor matched
+TP,5,113,TP,0.161309,FN,-0.090211
+TN,5,262,TN,-1.427355,TN,-1.375172
+FN,1,151,FN,-0.310241,FN,-0.298833
+FP,1,264,FP,0.029192,TN,-0.034326

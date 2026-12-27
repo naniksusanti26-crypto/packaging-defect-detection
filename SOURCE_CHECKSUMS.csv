@@ -1,0 +1,4 @@
+Source,SHA256,Notes
+Packaging_defect_detection.ipynb,b03d157b0d24a65f46da0b3365e025ccac6ffb8aecc1d968ffd08102c3339e49,"Public code-only notebook; all historical outputs, execution counters and display state removed; cell source unchanged."
+scripts/XAI_Augmentasi_SHAP_LIME_Satu_Blok (3).py,1a06482f8479d7ce1dbb0df742c7c56869fa0c0aa5fc8b4c9fe9a62c7f8837b2,Recovered original XAI script; unchanged
+Original author notebook (restricted reference only),1ec7e7a3de2182049102bca5713d85ee84460c167d7b5b08ea429a9403b8c86e,Original input with outputs kept privately; not included in public package.
